@@ -1,0 +1,10 @@
+insert into user_details(id,birth_date,name) values (1001,current_date(),'ranga');
+insert into user_details(id,birth_date,name) values (1002,current_date(),'rajesh');
+insert into user_details(id,birth_date,name) values (1003,current_date(),'venky');
+insert into user_details(id,birth_date,name) values (1004,current_date(),'rock');
+insert into post (id,description,user_id) values(2001,'hello i want to learn',1001);
+insert into post (id,description,user_id) values(2002,'hello i want to fly',1002);
+insert into post (id,description,user_id) values(2003,'hello i want to born',1003);
+insert into post (id,description,user_id) values(2004,'hello i want to climb',1001);
+insert into post (id,description,user_id) values(2005,'hello i want to sleep',1004);
+insert into post (id,description,user_id) values(2006,'hello i want to swim',1003);
